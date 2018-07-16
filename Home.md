@@ -19,9 +19,9 @@ Such is the science of Equivalent Integrations!
 * [Transmutation Generator](Transmutation-Generator)
 
 ## Items
-* [Soulbound Talisman](Soulbound Talisman)
-* [Alchemical Algorithms](Alchemical Algorithms)
-* [Efficiency Catalyst](Efficiency Catalyst)
+* [Soulbound Talisman](Soulbound-Talisman)
+* [Alchemical Algorithms](Alchemical-Algorithms)
+* [Efficiency Catalyst](Efficiency-Catalyst)
 
 ## Other
 * [Technical Details](Technical-Details)
