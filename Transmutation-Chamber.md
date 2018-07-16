@@ -2,7 +2,7 @@
 
 ![Transmutation Chamber](images/transmutation_chamber.jpg)
 
-##Description
+## Description
 This peculiar device is the focal point of your research. The Transmutation Tablet embedded within its mechanical shell allows it to convert items to and from EMC. However, the intense magical effort required for this necessitates a few conditions:
 
 First, it must be linked to the soul of an alchemist. It will use that alchemist's EMC to store and retrieve items, just like a Transmutation Table or Tablet. Perhaps a Talisman bound to you would be of use?
@@ -13,7 +13,7 @@ Third, because it is a machine and not an alchemist, it's prospects for learning
 
 Finally, because it is drawing directly from your own knowledge, it's impossible to control what items are exposed. Very simple automation (eg, extracting items via hopper) will be troublesome. However, if you can narrow down what is _attempted_ to be extracted, then it should be fine.
 
-##Recipe
+## Recipe
 
 ![Recipe](images/transmutation_chamber_recipe.png)
 
@@ -21,5 +21,5 @@ Finally, because it is drawing directly from your own knowledge, it's impossible
 * 4 x Iron Block
 * 1 x Transmutation Tablet
 
-##Notes
+## Notes
 Hooking this block up to something like an Applied Energiestics Storage Bus is intended and encouraged. However, be aware that AE has no idea that the items this block claims to have don't actually exist until requested. As a result, if you are short on EMC but have enough for any single ingredient, AE will withdraw and then re-insert the items a few times. This is harmless, but may cost some extra EMC due to the inefficiency penalty. 

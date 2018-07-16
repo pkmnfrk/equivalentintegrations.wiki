@@ -3,7 +3,7 @@
 
 ![Transmutation Generator](images/transmutation_generator.jpg)
 
-##Description
+## Description
 EMC is pure energy, derived from the various items you find yourself hoarding, is it not? Then, why can't you purify it
 and convert it into this "forge" energy that is popularized in the modern era?
 
@@ -22,7 +22,7 @@ Transmuation Chamber.
 Finally, you haven't figured out how to control it via Redstone. More research is required in this area. That said, it
 is capable of being manually enabled and disabled via its GUI.
 
-##Recipe
+## Recipe
 
 ![Recipe](images/transmutation_generator_recipe.png)
 
@@ -30,6 +30,6 @@ is capable of being manually enabled and disabled via its GUI.
 * 4 x Iron Block
 * 1 x Transmutation Tablet
 
-##Notes
+## Notes
 It consumes 1 second (20 ticks) worth of EMC at a time. This shouldn't matter, but in case it does to your work flow:
 be aware. 
