@@ -23,6 +23,9 @@ Such is the science of Equivalent Integrations!
 * [Alchemical Algorithms](Alchemical-Algorithms)
 * [Efficiency Catalyst](Efficiency-Catalyst)
 
+## Other
+* [Commands](Commands)
+
 ## About
 
 Equivalent Integrations is a Minecraft mod by Mike Caron, extending the mod
