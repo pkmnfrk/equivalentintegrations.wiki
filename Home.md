@@ -22,8 +22,10 @@ Such is the science of Equivalent Integrations!
 * [Soulbound Talisman](Soulbound-Talisman)
 * [Alchemical Algorithms](Alchemical-Algorithms)
 * [Efficiency Catalyst](Efficiency-Catalyst)
+* [Conjuration Assembler](Conjuration-Assembler)
 
 ## Other
+* [Integrations](Integrations)
 * [Commands](Commands)
 
 ## About
