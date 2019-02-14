@@ -1,5 +1,3 @@
-# Efficiency Catalyst
-
 ## Description
 These curious gems were discovered by accident, in a freak transmutation accident. The alchemist who discovered them
 was immediately taken in by their mystery and allure, declaring them to be the most "purrrrfect" gem.

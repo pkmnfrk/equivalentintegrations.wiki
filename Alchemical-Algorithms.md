@@ -1,5 +1,3 @@
-# Alchemical Algorithms
-
 ## Description
 This mighty tome contains vast knowledge, but is strangely indecipherable to you. It contains many ones and zeroes, in
 odd patterns. Fortunately, it's not meant for you, but for your mechanical constructs, who can read the strange code

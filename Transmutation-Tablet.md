@@ -1,5 +1,3 @@
-# Transmutation Tablet
-
 <img alt="That's a lot of blocks" src="images/bbw-integration.png" width="300" align="right">
 
 The Transmutation Table, and its portable upgrade, the Transmutation Tablet are fundamental tools in the world of Alchemy. You have been able to upgrade the Transmutation Table into the [Transmutation Chamber](Transmutation-Chamber) to allow for automation. However, the Transmutation Tablet itself has remained stubbornly manually operated.

@@ -1,6 +1,3 @@
-# Transmutation Generator
-
-
 ![Transmutation Generator](images/transmutation_generator.jpg)
 
 ## Description

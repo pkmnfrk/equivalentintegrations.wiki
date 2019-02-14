@@ -1,5 +1,3 @@
-# Transmutation Chamber
-
 ![Transmutation Chamber](images/transmutation_chamber.jpg)
 
 ## Description

@@ -1,5 +1,3 @@
-# Conjuration Assembler
-
 ## Description
 How many times has an alchemist found themselves building a vast construction necessitating the use of hundreds or thousands of blocks of various kinds? Or, been on lengthy mining expeditions, where dozens of nearly useless blocks of cobblestone and gravel fill their inventory?
 

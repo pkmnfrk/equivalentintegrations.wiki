@@ -1,5 +1,3 @@
-# Integrations
-
 Many other mods can be used in conjunction with Equivalent Integrations. In fact, it was designed explicitly to work with other mods!
 
 ## Storage Systems (AE2, Refined Storage)
