@@ -16,7 +16,7 @@ be possible to increase this threshold...
 Third, because it is a machine and not an alchemist, it's prospects for learning new items are limited. It knows how to
 craft anything you do, so if you find yourself in possession of new items needing to be inserted, you would do well to
 add them to a Transmutation Table yourself. Alternately, research into
-[machine learning algorithms](Alchemist-Algorithms) may prove fruitful...
+[machine learning algorithms](Alchemical-Algorithms) may prove fruitful...
 
 Finally, because it is drawing directly from your own knowledge, it's impossible to control what items are exposed. Very
 simple automation (eg, extracting items via hopper) will be troublesome. However, if you can narrow down what is
@@ -31,7 +31,9 @@ _attempted_ to be extracted, then it should be fine.
 * 1 x Transmutation Tablet
 
 ## Notes
-Hooking this block up to something like an Applied Energiestics Storage Bus is intended and encouraged. However, be
+Hooking this block up to something like an Applied Energistics Storage Bus is intended and encouraged. However, be
 aware that AE has no idea that the items this block claims to have don't actually exist until requested. As a result, if
 you are short on EMC but have enough for any single ingredient, AE will withdraw and then re-insert the items a few
-times. This is harmless, but may cost some extra EMC due to the inefficiency penalty. 
+times. This is harmless, but may cost some extra EMC due to the inefficiency penalty.
+
+A limitation in ProjectE prevents offline players from learning new items. This limitation is not avoided by Equivalent Integrations. So, even if you have inserted an [Alchemical Algorithms](Alchemical-Algorithms) to allow the chamber to learn new items, it will not work if you are offline.
