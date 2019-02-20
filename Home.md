@@ -16,6 +16,7 @@ Such is the science of Equivalent Integrations!
 ## Blocks
 
 * [Transmutation Chamber](Transmutation-Chamber)
+* [Transmutation Disassembler](Transmutation-Disassembler)
 * [Transmutation Generator](Transmutation-Generator)
 
 ## Items
